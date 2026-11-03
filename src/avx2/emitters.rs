@@ -82,7 +82,6 @@ pub fn mload_vecs(mask: &Ident, vars: &Vars, ptr: &Expr, stride: &Expr, card: us
         |(idx, name)| mlvec(mask,name, ptr, stride, idx, 0)
     ).collect()
 }
-
 pub fn fma_product(tids: &Vars, yids: &Vars, xptr: &Expr, s_x: &Expr, m: usize, k: usize) -> Instr {
     let mut products = Vec::with_capacity(m * k);
     for (bdx, b) in yids.iter().enumerate() {

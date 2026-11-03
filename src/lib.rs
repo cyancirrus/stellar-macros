@@ -3,7 +3,7 @@ mod avx2;
 mod instructs;
 
 const M: usize = 8;
-const B: usize = 4;
+const B: usize = 2;
 
 #[proc_macro]
 pub fn avx2_pack_simd_line(input: TokenStream) -> TokenStream {
