@@ -5,10 +5,9 @@ mod instructs;
 const M: usize = 8;
 const B: usize = 2;
 
-// test difference to see if my macros are up to date and what is build
-
 #[proc_macro]
 pub fn avx2_pack_simd_line(input: TokenStream) -> TokenStream {
+    println!("hello");
     avx2::pack::pack_simd_line(input)
 }
 #[proc_macro]
