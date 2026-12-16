@@ -94,7 +94,14 @@ pub fn fma_product(tids: &Vars, yids: &Vars, xptr: &Expr, s_x: &Expr, m: usize, 
     }
     products
 }
-pub fn fma_tproduct(tids: &Vars, yids: &Vars, xptr: &Expr, s_x: &Expr, m: usize, k: usize) -> Instr {
+pub fn fma_tproduct(
+    tids: &Vars,
+    yids: &Vars,
+    xptr: &Expr,
+    s_x: &Expr,
+    m: usize,
+    k: usize,
+) -> Instr {
     let mut products = Vec::with_capacity(m * k);
     for (bdx, b) in yids.iter().enumerate() {
         for (idx, ident) in tids.iter().enumerate() {

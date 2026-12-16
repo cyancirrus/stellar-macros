@@ -1,6 +1,7 @@
 use proc_macro::TokenStream;
 mod avx2;
 mod instructs;
+mod structures;
 
 const M: usize = 8;
 const B: usize = 2;
