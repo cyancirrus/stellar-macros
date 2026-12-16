@@ -7,7 +7,6 @@ const B: usize = 2;
 
 #[proc_macro]
 pub fn avx2_pack_simd_line(input: TokenStream) -> TokenStream {
-    println!("hello");
     avx2::pack::pack_simd_line(input)
 }
 #[proc_macro]
